@@ -1,0 +1,3 @@
+interface:
+  display_name: "任务认领与交接"
+  short_description: "维护任务认领、工作交接、个人开发日志和可核对的项目进度"
